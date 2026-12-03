@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T03:01:04Z",
+  "checked_at": "2026-12-03T10:47:41Z",
   "services": [
     {
       "name": "Cloud Secure Web Gateway",
@@ -26,7 +26,7 @@
       "state": "operational",
       "state_label": "정상",
       "state_css": "up",
-      "component_updated_at": "2026-10-15T01:40:52.490Z"
+      "component_updated_at": "2026-12-02T07:27:42.724Z"
     },
     {
       "name": "Edge Secure Web Gateway",
@@ -41,10 +41,10 @@
       "name": "Intelligence Services / WebFilter",
       "slug": "intelligence-services-webfilter",
       "url": "https://status.broadcom.com/services/intelligence-services-webfilter",
-      "state": "operational",
-      "state_label": "정상",
-      "state_css": "up",
-      "component_updated_at": "2026-11-09T15:51:46.602Z"
+      "state": "under-maintenance",
+      "state_label": "점검 중",
+      "state_css": "warn",
+      "component_updated_at": "2026-12-02T18:36:49.608Z"
     },
     {
       "name": "Symantec ZTNA",
@@ -53,7 +53,7 @@
       "state": "operational",
       "state_label": "정상",
       "state_css": "up",
-      "component_updated_at": "2026-11-26T10:26:37.916Z"
+      "component_updated_at": "2026-11-30T09:47:12.644Z"
     },
     {
       "name": "Web Isolation",
