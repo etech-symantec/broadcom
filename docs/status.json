@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T10:47:41Z",
+  "checked_at": "2026-12-04T07:17:08Z",
   "services": [
     {
       "name": "Cloud Secure Web Gateway",
@@ -8,7 +8,7 @@
       "state": "under-maintenance",
       "state_label": "점검 중",
       "state_css": "warn",
-      "component_updated_at": "2026-11-30T01:59:52.561Z"
+      "component_updated_at": "2026-12-03T17:50:41.238Z"
     },
     {
       "name": "CloudSOC CASB",
@@ -41,9 +41,9 @@
       "name": "Intelligence Services / WebFilter",
       "slug": "intelligence-services-webfilter",
       "url": "https://status.broadcom.com/services/intelligence-services-webfilter",
-      "state": "under-maintenance",
-      "state_label": "점검 중",
-      "state_css": "warn",
+      "state": "operational",
+      "state_label": "정상",
+      "state_css": "up",
       "component_updated_at": "2026-12-02T18:36:49.608Z"
     },
     {
@@ -53,7 +53,7 @@
       "state": "operational",
       "state_label": "정상",
       "state_css": "up",
-      "component_updated_at": "2026-11-30T09:47:12.644Z"
+      "component_updated_at": "2026-12-03T14:41:27.384Z"
     },
     {
       "name": "Web Isolation",
