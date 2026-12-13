@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-11T03:58:44Z",
+  "checked_at": "2026-12-13T09:20:31Z",
   "services": [
     {
       "name": "Cloud Secure Web Gateway",
       "slug": "cloud-secure-web-gateway",
       "url": "https://status.broadcom.com/services/cloud-secure-web-gateway",
-      "state": "operational",
-      "state_label": "정상",
-      "state_css": "up",
-      "component_updated_at": "2026-12-09T21:14:48.984Z"
+      "state": "under-maintenance",
+      "state_label": "점검 중",
+      "state_css": "warn",
+      "component_updated_at": "2026-12-11T21:04:25.117Z"
     },
     {
       "name": "CloudSOC CASB",
@@ -50,9 +50,9 @@
       "name": "Symantec ZTNA",
       "slug": "symantec-ztna",
       "url": "https://status.broadcom.com/services/symantec-ztna",
-      "state": "operational",
-      "state_label": "정상",
-      "state_css": "up",
+      "state": "under-maintenance",
+      "state_label": "점검 중",
+      "state_css": "warn",
       "component_updated_at": "2026-12-03T14:41:27.384Z"
     },
     {
